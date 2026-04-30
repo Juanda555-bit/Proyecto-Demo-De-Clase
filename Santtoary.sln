@@ -1,0 +1,42 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.3.11505.172
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Santtoary.Shared", "Santtoary.Shared\Santtoary.Shared.csproj", "{657A927A-22FB-4469-A934-9356EE01B413}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Santtoary.API", "Santtoary.API\Santtoary.API.csproj", "{7F94D3FC-7BB1-4975-ADD9-5B7E72E3879A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Santtoary.WEB", "Santtoary.WEB\Santtoary.WEB.csproj", "{05C9BD99-846A-44FA-89F8-72A788CA589F}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Elementos de la solución", "Elementos de la solución", "{09089018-DFB9-4E9D-91AC-2D17DE23E340}"
+	ProjectSection(SolutionItems) = preProject
+		README.md = README.md
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{657A927A-22FB-4469-A934-9356EE01B413}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{657A927A-22FB-4469-A934-9356EE01B413}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{657A927A-22FB-4469-A934-9356EE01B413}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{657A927A-22FB-4469-A934-9356EE01B413}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7F94D3FC-7BB1-4975-ADD9-5B7E72E3879A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7F94D3FC-7BB1-4975-ADD9-5B7E72E3879A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7F94D3FC-7BB1-4975-ADD9-5B7E72E3879A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7F94D3FC-7BB1-4975-ADD9-5B7E72E3879A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{05C9BD99-846A-44FA-89F8-72A788CA589F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{05C9BD99-846A-44FA-89F8-72A788CA589F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{05C9BD99-846A-44FA-89F8-72A788CA589F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{05C9BD99-846A-44FA-89F8-72A788CA589F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F75C4721-AB68-48F3-B48E-0136BD522F1A}
+	EndGlobalSection
+EndGlobal
